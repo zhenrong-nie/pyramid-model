@@ -1,0 +1,20 @@
+Pyramid-27 v1.1 发布操作单（发布按钮必须由作者本人点击）
+
+新压缩包：pyramid27_v1.1.zip（30,548 字节，MD5 9da1f1ccaa07803d725a1109f4acdf23）
+完整路径：C:\Users\nie zhen rong\Documents\qwen-agent\W6wPI91mhr\default\pyramid27\pyramid27_v1.1.zip
+（此路径已放入剪贴板，上传时可直接在文件名框 Ctrl+V）
+
+步骤：
+1. 打开 https://zenodo.org/records/24876147 → 右上 Manage record → 点绿色 New version。
+   系统会新建一个 v1.1 草稿，自动带入全部元数据和旧文件。
+2. Files 区：先删除旧的 pyramid27_v1.0.zip（文件行右侧的删除/垃圾桶图标；草稿里删文件不影响已发表的 v1.0），
+   再点 Upload files，在文件名框 Ctrl+V 粘贴上面的路径，点"打开"。等绿色进度条 100%。
+3. Basic information：Publication date 改为 2026-12-08。
+4. Recommended information（蓝条点开）：Version 改为 v1.1。
+5. Description（可选但建议）：在英文段末尾另起一段粘贴下面这句：
+   v1.1 (2026-12-08): added mechanics.md and two self-checking scripts analysing the claim that regularly decreasing block sizes make pyramids taller and more stable; four global masonry criteria are shown to be independent of block partitioning, while the construction-feasibility benefit is quantified.
+6. 每改几栏点一次 Save draft。
+7. Preview 核对：新 zip 在、版本 v1.1、日期 2026-12-08、作者与许可不变。
+8. 由作者本人点绿色 Publish，确认弹窗点绿色 Publish。
+   注意：v1.1 会获得一个新的专属 DOI；全版本 DOI 10.5281/zenodo.24876146 不变，始终指向最新版。
+9. 把显示新 DOI 的页面拍照发回，用于回填 README 引用。
