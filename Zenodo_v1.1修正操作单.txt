@@ -1,0 +1,72 @@
+Zenodo 记录修正操作单（2026-12-08，依据公开接口实时核验）
+记录：https://zenodo.org/records/24876147
+
+现状：记录已发布，版本标签 v1.1、日期 2026-12-08，但文件仍是 pyramid27_v1.0.zip
+（24,528 字节，MD5 cfdbe1f193981e5dc546d33a094ce138）；v1.1 包未上传；未产生新 DOI。
+需修复：① Description 末尾误粘的本机路径（已公开，含用户名，尽快删除）
+　　　　② 英文摘要损坏（self-checksss）　③ 资源类型变为 Publication（原 Dataset）
+
+════════════════════════════════════════════
+第一步：修复已发布记录（Manage record → Edit）
+════════════════════════════════════════════
+
+1. Description：全选删除，整段粘贴下面的干净版（已删路径、已修复摘要）：
+===
+AI assistance statement: This work was prepared with the assistance of an AI assistant (computation scripting, numerical verification, drafting and metadata preparation). The author has reviewed all content and takes full responsibility for it. No AI system is listed as an author, and no AI system made any research judgement.
+
+Abstract: This dataset reconstructs a right square pyramid with base edge a = 27 (unit-neutral) and face slope theta = 51.8 deg, recomputing height, slant height, lateral edge, volume, areas and the face dihedral angle, with two 31-row sensitivity scans. The substantive result is what "51.8 deg" actually is: the surveyed slope of Khufu is 51 deg 50 min 40 s (51.84444 deg) and the canonical Egyptian seked of 5 palms 2 fingers converts to 51.84277 deg, so 51.8 deg lies 0.04277 deg (2.566 arcmin) below both. That gap costs 0.1535 percent of height at a = 27 and 0.2250 m at the real scale of Khufu. Rounded decimal angles are therefore an unsafe basis for inferring ancient slopes; the seked or the raw height/base pair is sturdier. The "pi in the pyramid" claim is also disconfirmed: perimeter divided by height equals 8 over tan(theta), depends on the slope alone, and equals 2 pi exactly at 51.853974 deg, which is steeper than seked 5.5, so rounding to 51.8 deg pushes the ratio about five times further from 2 pi. Seven runtime self-checks pass, including the octahedral dihedral arccos(-1/3); reproducing the published height of Khufu to within 7.6 mm validates the code. No archaeological claim is made, and the base edge 27 is an author-chosen parameter with no asserted provenance.
+
+AI 辅助声明：本作品在 AI 助手协助下完成（计算脚本编写、数值核验、文稿起草与元数据整理）。全部内容已由作者本人逐条审核，作者对全部内容承担全部责任。AI 未被列为作者，亦未参与任何研究判断。
+
+摘要（中文）：本研究以底边 a = 27（无量纲单位 u）、面倾角 θ = 51.8° 为正四棱锥模型，复算了高、斜高、侧棱、体积、侧面积、棱面二面角等全部几何量，并给出两组各 31 行的敏感度扫描表。核心结论不是这组数字本身，而是"51.8°"这个角度到底是什么：胡夫金字塔实测面倾角为 51°50′40″（51.84444°），埃及标准坡度 seked 5 掌 2 指换算为 51.84277°，而 51.8° 比二者都低 0.04277°（2.566 角分）。这一差距在 a = 27 上损失 0.1535% 的高度，在胡夫实际尺度上相当于 0.2250 米——约一到两层外壳石料。因此，用四舍五入的十进制角度反推古建坡度并不稳健，应以 seked 或"高/底边"原始值为准。本研究同时否证了"金字塔含 π"的说法：周长/高之比 8/tan θ 只与坡度有关、与底边无关，精确等于 2π 的角度是 51.853974°，比 seked 5.5 更陡；取 51.8° 反而使该比值偏离 2π 约 5 倍。七项运行时自检全部通过；以实测角度复算胡夫原高，与公布值残差仅 7.6 毫米，验证了代码正确性。
+
+说明：底边 27 为作者自设参数，单位中性，不声称任何出处；文中参考测量值均为二手文献转引；结果保留 6 位小数仅为便于复核算术，不代表现实精度。本研究不做任何考古主张。
+===
+
+2. Version：改回 v1.0（此记录的文件仍是 v1.0 包；v1.1 留给第二步的新版本）
+===
+v1.0
+===
+
+3. Publication date：改回原发表日
+===
+2026-12-06
+===
+
+4. Resource type：改回 Dataset
+5. 点 Save 保存。核对：描述里不再有 C:\ 开头的路径、摘要为 self-checks pass。
+
+════════════════════════════════════════════
+第二步：创建真正的 v1.1（Manage record → 绿色 New version）
+════════════════════════════════════════════
+草稿会自动带入第一步修好的全部元数据。
+
+1. Files：删除草稿中的 pyramid27_v1.0.zip，点 Upload files 上传新包。
+   ⚠️ 路径只粘进上传弹窗的"文件名"输入框（Ctrl+V），千万不要粘进 Description！
+   新包：pyramid27_v1.1.zip　30,548 字节　MD5 9da1f1ccaa07803d725a1109f4acdf23
+   完整路径（剪贴板里就是它）：
+===
+C:\Users\nie zhen rong\Documents\qwen-agent\W6wPI91mhr\default\pyramid27\pyramid27_v1.1.zip
+===
+   等绿色进度条 100%。
+
+2. Publication date 改为：
+===
+2026-12-08
+===
+
+3. Version 改为：
+===
+v1.1
+===
+
+4. Description：在末尾另起一段，追加：
+===
+v1.1 (2026-12-08): added mechanics.md and two self-checking scripts analysing the claim that regularly decreasing block sizes make pyramids taller and more stable; four global masonry criteria are shown to be independent of block partitioning, while the construction-feasibility benefit is quantified.
+===
+
+5. Save draft → Preview 核对：新 zip 在（30.5 kB）、旧 zip 已删、v1.1、2026-12-08、
+   Dataset、描述无本机路径。
+6. 由你本人点绿色 Publish（永久生效、不可删除、只能标记撤回）。
+   v1.1 获得新专属 DOI；全版本 DOI 10.5281/zenodo.24876146 不变，指向最新版。
+7. 把新 DOI 页面拍照发回，用于回填 README.md 第 8 节引用。
