@@ -1,0 +1,52 @@
+Zenodo v1.1 填表对照清单（按页面从上到下顺序；只复制「===」块之间的内容，不要复制栏名和说明）
+作者：NIE, Zhenrong　整理日期：2026-12-08
+入口：https://zenodo.org/records/24876147 → 右上 Manage record → 绿色 New version
+（系统自动新建 v1.1 草稿并带入全部元数据与旧文件；已发表的 v1.0 不受影响）
+
+────────────────────────────────────────────
+【0】Files 区块 —— 需要操作
+  ① 删除草稿中的旧文件 pyramid27_v1.0.zip（文件行右侧垃圾桶图标；只影响草稿，不影响已发表的 v1.0）
+  ② 点 Upload files 上传新包 pyramid27_v1.1.zip
+     30,548 字节　MD5 9da1f1ccaa07803d725a1109f4acdf23（2026-12-08 复核一致）
+     文件名框可直接粘贴的完整路径（已放入剪贴板，Ctrl+V 即可）：
+===
+C:\Users\nie zhen rong\Documents\qwen-agent\W6wPI91mhr\default\pyramid27\pyramid27_v1.1.zip
+===
+  等绿色进度条到 100%。
+
+────────────────────────────────────────────
+【1】Basic information → Title —— 自动带入，不改
+【2】Creators —— 自动带入，不改（NIE, Zhenrong / Independent researcher）
+【3】Resource type —— Dataset，不改
+【4】Language —— English，不改
+【5】License —— CC-BY-4.0，不改
+
+────────────────────────────────────────────
+【6】Basic information → Publication date（改为今天）
+===
+2026-12-08
+===
+
+────────────────────────────────────────────
+【7】Recommended information（蓝条点开）→ Version
+===
+v1.1
+===
+
+────────────────────────────────────────────
+【8】Description —— 保留原有全部内容，在英文摘要末尾另起一段，追加下面这段：
+===
+v1.1 (2026-12-08): added mechanics.md and two self-checking scripts analysing the claim that regularly decreasing block sizes make pyramids taller and more stable; four global masonry criteria are shown to be independent of block partitioning, while the construction-feasibility benefit is quantified.
+===
+
+────────────────────────────────────────────
+【9】Keywords —— 自动带入，不改
+
+────────────────────────────────────────────
+【10】收尾
+  每改几栏点一次 Save draft（安全，可反复保存）。
+  Preview 核对：新 zip 在、旧 zip 已删、Version 为 v1.1、日期 2026-12-08、作者与许可不变。
+  核对无误后，由你本人点绿色 Publish，确认弹窗再点绿色 Publish。
+  注意：发布永久生效、不可删除、只能标记撤回。
+  v1.1 会获得一个新的专属 DOI；全版本 DOI 10.5281/zenodo.24876146 不变，始终指向最新版。
+  发布后把显示新 DOI 的页面拍照发回，用于回填 README.md 第 8 节的引用。
